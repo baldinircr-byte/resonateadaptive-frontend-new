@@ -4,7 +4,6 @@ import Link from "next/link";
 import { ContactForm } from "@/components/contact-form";
 import { ExpandableSpecImage } from "@/components/expandable-spec-image";
 import { Footer } from "@/components/footer";
-import { ProductCheckoutButton } from "@/components/product-checkout-button";
 import { SiteNav } from "@/components/site-nav";
 import { TestimonialCarousel } from "@/components/testimonial-carousel";
 
@@ -73,7 +72,7 @@ export default function Home() {
               Resonate Adaptive makes it possible for disabled individuals to press the damper pedal without the need for lower limb function.
             </p>
             <div className="heroActions">
-              <a href="#product" className="button buttonPrimary">Order Now</a>
+              <a href="#contact" className="button buttonPrimary">Get more info</a>
               <a href="#contact" className="button buttonSecondary">Get in touch</a>
             </div>
           </div>
@@ -105,24 +104,23 @@ export default function Home() {
         <div className="shell storyGrid productGrid">
           <div>
             <p className="eyebrow">The Product</p>
-            <h2>Order Resonate</h2>
+            <h2>Learn more about Resonate</h2>
             <div className="productPurchaseCard">
               <div className="productPriceRow">
                 <div>
-                  <p className="productMetaLabel">Price</p>
-                  <p className="productMetaValue">C$4,800</p>
-                  <p className="productMetaNote">Or as low as C$256.33/month with Affirm.</p>
-                  <p className="productMetaNote">Shipping is billed separately.</p>
+                  <p className="productMetaLabel">Product development</p>
+                  <p className="productMetaValue">Our first version is now available.</p>
+                  <p className="productMetaNote">We are also working on the next version of Resonate.</p>
                 </div>
-                <ProductCheckoutButton />
+                <a href="#contact" className="button buttonDark productCheckoutButton">Get more info</a>
               </div>
             </div>
 
             <div className="productMetaGrid productInfoGrid">
               <div className="productMetaCard">
                 <p className="productMetaLabel">Availability</p>
-                <p className="productMetaValue">Limited quantities</p>
-                <p className="productMetaNote">Current release available now.</p>
+                <p className="productMetaValue">First version available</p>
+                <p className="productMetaNote">Contact us for current details and updates on what comes next.</p>
               </div>
               <div className="productMetaCard">
                 <p className="productMetaLabel">What’s included</p>
@@ -147,7 +145,7 @@ export default function Home() {
             </div>
 
             <div className="heroActions desktopOnly">
-              <a href="#contact" className="button buttonSecondaryOnLight">Product questions</a>
+              <a href="#contact" className="button buttonSecondaryOnLight">Get more info</a>
             </div>
           </div>
 
@@ -162,7 +160,7 @@ export default function Home() {
               />
             </div>
             <div className="heroActions mobileOnly">
-              <a href="#contact" className="button buttonSecondaryOnLight">Product questions</a>
+              <a href="#contact" className="button buttonSecondaryOnLight">Get more info</a>
             </div>
           </div>
         </div>
@@ -213,8 +211,8 @@ export default function Home() {
             />
           </div>
           <div id="contact" className="contactBlock">
-            <p className="eyebrow">Get in touch</p>
-            <h2>Please reach out with any questions, product inquiries, or simply to tell us your story.</h2>
+            <p className="eyebrow">Get more info</p>
+            <h2>Ask about the current Resonate device and the next version in development.</h2>
             <p className="bodyCopy">
               If this could help you, your child, your students, or your program, we want to hear from you.
             </p>
