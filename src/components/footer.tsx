@@ -4,6 +4,7 @@ import Link from "next/link";
 
 const links = [
   { href: "#product", label: "Product" },
+  { href: "/#performances", label: "Performances" },
   { href: "#about", label: "About" },
   { href: "#why", label: "Why Resonate" },
   { href: "#contact", label: "Contact" },

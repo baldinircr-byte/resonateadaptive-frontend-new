@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ContactForm } from "@/components/contact-form";
 import { ExpandableSpecImage } from "@/components/expandable-spec-image";
 import { Footer } from "@/components/footer";
+import { Performances } from "@/components/performances";
 import { SiteNav } from "@/components/site-nav";
 import { TestimonialCarousel } from "@/components/testimonial-carousel";
 
@@ -165,6 +166,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Performances />
 
       <section id="about" className="section sectionLight sectionWarm">
         <div className="shell storyGrid">

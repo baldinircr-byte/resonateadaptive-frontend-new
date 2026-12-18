@@ -193,7 +193,8 @@ h6,
 }
 
 .mobileStickyPanelOpen {
-  max-height: 18rem;
+  max-height: min(22rem, calc(100dvh - 100px));
+  overflow-y: auto;
 }
 
 .mobileStickyPanelList {
@@ -1014,6 +1015,17 @@ h6,
   gap: 12px 24px;
   color: rgba(255,255,255,0.48);
   font-size: 0.92rem;
+}
+
+@media (max-width: 1090px) {
+  .heroNavList {
+    gap: 10px;
+  }
+
+  .heroNav a {
+    font-size: 0.72rem;
+    padding: 0 12px;
+  }
 }
 
 @media (max-width: 960px) {
