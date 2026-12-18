@@ -9,13 +9,20 @@ import styles from "./performances.module.css";
 const recordings = [
   {
     id: "2BTTI5wrk24",
-    cover: "/images/pages/riccardo-bite-switch.webp",
+    cover: {
+      src: "/images/pages/riccardo-bite-switch.webp",
+      sizes: "(max-width: 720px) 100vw, (max-width: 1168px) 65vw, 721px",
+    },
     label: "Featured performance",
     title: "Riccardo at the piano",
   },
   {
     id: "0_toaPEhtDY",
-    cover: "/images/pages/riccardo-winspear-eso.webp",
+    cover: {
+      src: "/images/pages/riccardo-winspear-eso.webp",
+      // The tall desktop card crops both sides. Keep the full 1600px WebP for detail.
+      unoptimized: true,
+    },
     label: "In concert with",
     title: "Edmonton Symphony",
   },
@@ -76,12 +83,7 @@ export function Performances() {
           {recordings.map((video, index) => (
             <Dialog.Root key={video.id}>
               <Dialog.Trigger className={styles.recording} aria-label={`Play ${video.title}`}>
-                <Image
-                  src={video.cover}
-                  alt=""
-                  fill
-                  sizes={index === 0 ? "(max-width: 720px) 100vw, (max-width: 1168px) 65vw, 721px" : "(max-width: 720px) 100vw, 375px"}
-                />
+                <Image {...video.cover} alt="" fill />
                 <span className={styles.caption}>
                   <span className={styles.play}>
                     <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
