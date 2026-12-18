@@ -4,10 +4,6 @@
 }
 
 .intro {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  align-items: end;
-  gap: 30px;
   margin-bottom: 38px;
 }
 
@@ -24,13 +20,6 @@
   font-size: clamp(2.15rem, 3.8vw, 3.45rem);
   line-height: 1.06;
   letter-spacing: -0.048em;
-}
-
-.listening {
-  color: #d2cfc9;
-  font-size: clamp(1rem, 1.22vw, 1.11rem);
-  line-height: 1.65;
-  max-width: 48ch;
 }
 
 .recordings {
@@ -224,9 +213,8 @@
 
 @media (max-width: 960px) {
   .performances { padding-block: 96px 56px; }
-  .intro { grid-template-columns: 1fr; gap: 16px; margin-bottom: 25px; }
+  .intro { margin-bottom: 25px; }
   .performances .intro h2 { font-size: clamp(2rem, 5vw, 2.6rem); margin-top: 10px; }
-  .listening { max-width: 62ch; }
   .recordings { grid-template-columns: 1.45fr 1fr; gap: 16px; }
   .recording:first-child { aspect-ratio: 1.46; }
   .caption { padding: 18px; gap: 12px; }
@@ -236,11 +224,10 @@
 
 @media (max-width: 720px) {
   .performances .inner { width: min(100% - 38px, 510px); }
-  .intro { gap: 13px; margin-bottom: 22px; }
+  .intro { margin-bottom: 22px; }
   .intro .kicker { font-size: 0.66rem; gap: 10px; }
   .kicker svg { width: 22px; height: 22px; }
   .performances .intro h2 { font-size: clamp(1.7rem, 8.33vw, 2.25rem); }
-  .listening { line-height: 1.55; }
   .recordings { grid-template-columns: 1fr; gap: 15px; }
   .recording, .recording:first-child { border-radius: 18px; aspect-ratio: 1.68; }
   .recording::after { background: linear-gradient(180deg, transparent 22%, #09080638 45%, #080705e8); }

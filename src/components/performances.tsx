@@ -63,21 +63,15 @@ export function Performances() {
   return (
     <section id="performances" className={`section sectionDark ${styles.performances}`} aria-labelledby="performances-title">
       <div className={`shell ${styles.inner}`}>
-        <div className={styles.intro}>
-          <div>
-            <p className={`eyebrow ${styles.kicker}`}>
-              <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
-                <path d="M2 10v4M6 6v12M10 2v20M14 7v10M18 5v14M22 10v4" />
-              </svg>
-              In performance
-            </p>
-            <h2 id="performances-title">Hear what’s possible.</h2>
-          </div>
-          <p className={styles.listening}>
-            Listen for the notes that linger after Riccardo Baldini lifts his hands from the keys.
-            He controls the damper pedal with Resonate’s bite switch.
+        <header className={styles.intro}>
+          <p className={`eyebrow ${styles.kicker}`}>
+            <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
+              <path d="M2 10v4M6 6v12M10 2v20M14 7v10M18 5v14M22 10v4" />
+            </svg>
+            In performance
           </p>
-        </div>
+          <h2 id="performances-title">Hear what’s possible.</h2>
+        </header>
         <div className={styles.recordings}>
           {recordings.map((video, index) => (
             <Dialog.Root key={video.id}>
