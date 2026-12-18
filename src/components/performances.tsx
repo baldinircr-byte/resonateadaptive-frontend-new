@@ -34,34 +34,34 @@ function Player({ initialIndex }: { initialIndex: number }) {
   const nextIndex = (index + 1) % recordings.length;
 
   return (
-    <Dialog.Content className={styles.player}>
-      <header className={styles.playerHeader}>
-        <div>
-          <Dialog.Description className={styles.label}>Riccardo Baldini · Piano</Dialog.Description>
-          <Dialog.Title aria-live="polite">{video.title}</Dialog.Title>
-        </div>
-        <Dialog.Close aria-label="Close video" className={styles.close}>
-          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-            <path d="M5 5l14 14M5 19 19 5" />
-          </svg>
-        </Dialog.Close>
-      </header>
-      <iframe
-        key={video.id}
-        title={`${video.title} — Riccardo Baldini on YouTube`}
-        src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&playsinline=1&rel=0`}
-        allow="autoplay; encrypted-media; picture-in-picture"
-        referrerPolicy="strict-origin-when-cross-origin"
-        allowFullScreen
-      />
-      <footer className={styles.controls}>
-        <a href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noopener">
-          Watch on YouTube <span aria-hidden="true">↗</span>
-        </a>
-        <button type="button" onClick={() => setIndex(nextIndex)}>
-          Switch to {recordings[nextIndex].title} <span aria-hidden="true">→</span>
-        </button>
-      </footer>
+    <Dialog.Content className={styles.player} aria-describedby={undefined}>
+      <Dialog.Title className={styles.srOnly} aria-live="polite">{video.title}</Dialog.Title>
+      <Dialog.Close aria-label="Close video" className={styles.close}>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+          <path d="M5 5l14 14M5 19 19 5" />
+        </svg>
+      </Dialog.Close>
+      <div className={styles.videoPanel}>
+        <iframe
+          key={video.id}
+          title={`${video.title} — Riccardo Baldini on YouTube`}
+          src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&playsinline=1&rel=0`}
+          allow="autoplay; encrypted-media; picture-in-picture"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
+        <footer className={styles.controls}>
+          <a href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noopener">
+            Watch on YouTube
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5">
+              <path d="M3 13 13 3M4 3h9v9" />
+            </svg>
+          </a>
+          <button type="button" onClick={() => setIndex(nextIndex)}>
+            Switch to {recordings[nextIndex].title} <span aria-hidden="true">→</span>
+          </button>
+        </footer>
+      </div>
     </Dialog.Content>
   );
 }
